@@ -1,0 +1,36 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "degustibus-883d3",
+          "appId": "1:189894194561:android:d3bf48a71a14ddd5b3e480",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "degustibus-883d3",
+          "configurations": {
+            "android": "1:189894194561:android:d3bf48a71a14ddd5b3e480",
+            "web": "1:189894194561:web:2d7b0a915a6ddf29b3e480"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

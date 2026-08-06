@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "189894194561",
+    "project_id": "degustibus-883d3",
+    "storage_bucket": "degustibus-883d3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:189894194561:android:d3bf48a71a14ddd5b3e480",
+        "android_client_info": {
+          "package_name": "com.example.degustibus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZ7KGwVEjjlFtRSnZqqbvAH9Ky-FXg_M0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
